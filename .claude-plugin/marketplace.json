@@ -1,6 +1,6 @@
 {
   "name": "keenable",
-  "description": "Keenable's plugin for Claude: keyless web search and page extraction.",
+  "description": "Keenable's plugin for Claude: keyless web research and signed-in Live Monitors.",
   "owner": {
     "name": "Keenable",
     "email": "support@keenable.ai"
@@ -9,7 +9,7 @@
     {
       "name": "keenable",
       "source": "./plugins/keenable",
-      "description": "Keyless web search and clean page extraction through Keenable's hosted MCP server, with web research skills.",
+      "description": "Keyless web search and clean page extraction through Keenable's hosted MCP server, with web research and signed-in Live Monitors skills.",
       "category": "productivity"
     }
   ]
