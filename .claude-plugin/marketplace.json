@@ -9,7 +9,7 @@
     {
       "name": "keenable",
       "source": "./plugins/keenable",
-      "description": "Keyless web search and clean page extraction through Keenable's hosted MCP server, with web research skills.",
+      "description": "Keyless web search and clean page extraction through Keenable's hosted MCP server, with skills for search, fetch, Live Monitors and research.",
       "category": "productivity"
     }
   ]

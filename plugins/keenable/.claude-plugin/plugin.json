@@ -1,8 +1,8 @@
 {
   "name": "keenable",
   "displayName": "Keenable",
-  "version": "1.1.1",
-  "description": "Web search and clean page extraction through Keenable's hosted MCP server, with skills for everyday web research and cited multi-source research. Keyless: no signup or API key.",
+  "version": "1.2.0",
+  "description": "Web search and clean page extraction through Keenable's hosted MCP server, with skills for searching, reading pages, Live Monitors and cited multi-source research. Search and fetch are keyless; monitors need a Keenable account.",
   "author": {
     "name": "Keenable",
     "email": "support@keenable.ai",
@@ -11,7 +11,7 @@
   "homepage": "https://keenable.ai",
   "repository": "https://github.com/keenableai/keenable-claude-plugin",
   "license": "MIT",
-  "keywords": ["web-search", "search", "web", "research", "content-extraction", "mcp", "keyless"],
+  "keywords": ["web-search", "search", "web", "research", "content-extraction", "monitoring", "mcp", "keyless"],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://docs.keenable.ai/integrations/claude",
   "supportUrl": "https://keenable.ai/contact",

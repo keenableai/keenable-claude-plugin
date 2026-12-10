@@ -4,8 +4,9 @@ Search the web and read pages as clean markdown from Claude with
 [Keenable](https://keenable.ai), a web search engine built for AI agents.
 **Keyless:** no signup and no API key.
 
-The plugin connects Claude to Keenable's hosted MCP server and adds two skills:
-one for everyday web lookups, one for multi-source research with citations.
+The plugin connects Claude to Keenable's hosted MCP server and adds skills for
+searching, reading pages, watching topics with Live Monitors and multi-source
+research with citations.
 
 ## Install
 
@@ -32,11 +33,20 @@ same server is available as the **Keenable Web Search** connector in
 | `search_web_pages` | Ranked web results with an excerpt of each page, narrowed by site or publication date when needed. |
 | `fetch_page_content` | Any URL as clean markdown, or only the part an extraction prompt asks for. |
 
+With an API key or a Keenable sign-in (see [Your own account](#your-own-account)),
+the server also lists eight Live Monitors tools: `create_monitor`,
+`list_monitors`, `get_monitor`, `update_monitor`, `trigger_monitor`,
+`delete_monitor`, `restore_monitor` and `get_deliveries`. A monitor is a
+standing search: Keenable matches newly crawled pages against it and sends what
+fits as deliveries.
+
 ## Skills
 
 | Skill | What it does |
 |---|---|
-| `keenable-web` | Everyday web lookups: when to search, when to read a page, how to cite. |
+| `keenable-search` | Web searches: queries, the `objective` field, site and date filters, citing results. |
+| `keenable-fetch` | Reading pages: up to 20 URLs a call, extraction prompts, live reads. |
+| `keenable-monitors` | Live Monitors: setting one up, reading its deliveries, changing, pausing or deleting it. Needs an API key or sign-in. |
 | `keenable-deep-research` | Breaks a broad question into sub-questions, reads the strongest sources, cross-checks, and writes a cited answer. |
 
 ## Example prompts
@@ -56,11 +66,11 @@ Research the leading agent observability platforms and compare them in a table,
 with a source link for every claim.
 ```
 
-## Higher rate limits
+## Your own account
 
 The plugin sends no credentials, so it runs on Keenable's shared public tier
-([rate limits](https://docs.keenable.ai/rate-limits)). To use your own Keenable
-account instead:
+([rate limits](https://docs.keenable.ai/rate-limits)) and lists no monitor
+tools. To use your own Keenable account, with higher limits and Live Monitors:
 
 - **Claude Code:** add the same server yourself with an API key from the
   [console](https://app.keenable.ai/console). Claude Code then skips the
