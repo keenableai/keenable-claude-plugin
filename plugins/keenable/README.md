@@ -2,10 +2,9 @@
 
 Search the web and read pages as clean markdown from Claude with
 [Keenable](https://keenable.ai), a web search engine built for AI agents.
-**Keyless:** no signup and no API key.
+Web search and page extraction work without a key. Live Monitors require a connected Keenable organization with access.
 
-The plugin connects Claude to Keenable's hosted MCP server and adds two skills:
-one for everyday web lookups, one for multi-source research with citations.
+The plugin connects Claude to Keenable's hosted MCP server and adds skills for web lookups, cited research and recurring news.
 
 ## Install
 
@@ -16,7 +15,7 @@ one for everyday web lookups, one for multi-source research with citations.
 /plugin install keenable@keenable
 ```
 
-Run `/mcp` to confirm the `keenable` server is connected with both tools, then
+Run `/mcp` to confirm the `keenable` server is connected, then
 ask something that needs the live web.
 
 **Claude (web, Desktop, Cowork)**
@@ -38,6 +37,7 @@ same server is available as the **Keenable Web Search** connector in
 |---|---|
 | `keenable-web` | Everyday web lookups: when to search, when to read a page, how to cite. |
 | `keenable-deep-research` | Breaks a broad question into sub-questions, reads the strongest sources, cross-checks, and writes a cited answer. |
+| `keenable-live-monitors` | Watches a topic with your connected account and reads new deliveries. |
 
 ## Example prompts
 
@@ -56,7 +56,7 @@ Research the leading agent observability platforms and compare them in a table,
 with a source link for every claim.
 ```
 
-## Higher rate limits
+## Connect your account for Live Monitors or higher rate limits
 
 The plugin sends no credentials, so it runs on Keenable's shared public tier
 ([rate limits](https://docs.keenable.ai/rate-limits)). To use your own Keenable
@@ -78,7 +78,9 @@ account instead:
 
 ## Data and security
 
-The plugin talks only to `https://api.keenable.ai/mcp` over HTTPS. Search
+With Live Monitors, the connected account sends the topic, schedule and any requested webhook destination to Keenable.
+
+The default connection talks only to `https://api.keenable.ai/mcp` over HTTPS. Search
 queries, the optional search `objective` and requested URLs are sent to Keenable, along with an
 `X-Keenable-Title: claude-plugin` header that identifies the plugin's traffic.
 It sends no credentials, runs no local code or shell commands, and reads no
