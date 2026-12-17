@@ -1,8 +1,8 @@
 # Keenable plugin for Claude
 
 Keyless web search and clean page extraction for Claude through
-[Keenable](https://keenable.ai)'s hosted MCP server, with skills for everyday
-web lookups and cited multi-source research.
+[Keenable](https://keenable.ai)'s hosted MCP server, with skills for search,
+page reading, cited research, docs lookup and Live Monitors.
 
 The plugin lives in [`plugins/keenable`](./plugins/keenable); its
 [README](./plugins/keenable/README.md) covers the tools, skills, rate limits and
