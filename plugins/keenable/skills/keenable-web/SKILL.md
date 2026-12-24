@@ -48,7 +48,7 @@ authentication.
 - For a long page where only one fact matters, pass `prompt` (for example
   "List the pricing tiers with monthly prices") to get just that, or lower
   `max_chars`.
-- Set `live: true` when the page changes often and the latest version matters.
+- Set `max_age_hours: 0` when the page changes often and the latest version matters.
 
 ## Limits
 
